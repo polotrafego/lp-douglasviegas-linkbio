@@ -1,4 +1,4 @@
-# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v4)
+# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v5)
 
 Landing page **linkbio** (versão reduzida) do Douglas Viegas, para uso em link na bio
 e campanhas. Site 100% estático (HTML + CSS + JS), pronto para **Vercel + GitHub**.

@@ -154,7 +154,6 @@
   .hero-kicker .sep{ width:5px; height:5px; border-radius:50%; background:rgba(245,239,233,0.35); flex-shrink:0; }
   .hero-kicker .who{ color:var(--cream-on-dark); }
   .hero-card p.sub{ font-size:16.5px; line-height:1.65; color:var(--text-on-dark); max-width:470px; margin-top:22px; }
-  .hero-card p.sub b{ color:var(--cream-on-dark); font-weight:800; }
   .hero-ctas{ display:flex; align-items:center; gap:16px; margin-top:30px; flex-wrap:wrap; }
   .hero-fine{ font-size:13px; color:var(--text-on-dark); margin-top:22px; max-width:440px; line-height:1.6; opacity:.85; }
   .hero-photo-col{ position:relative; }
