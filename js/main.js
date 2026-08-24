@@ -45,6 +45,29 @@ function loadPalestraVideo(){
     track.scrollBy({ left: dir * step * 2, behavior: 'smooth' });
   }
 
+  // parallax do mouse no hero: a foto e os cards flutuantes (logo + credencial)
+  // se deslocam por data-depth. Mesmo padrão da home do Academy / LP do Dennis.
+  (function(){
+    const hero = document.getElementById('heroCard');
+    if(!hero) return;
+    if(!window.matchMedia('(pointer: fine)').matches) return;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const layers = [...hero.querySelectorAll('[data-depth]')];
+    if(!layers.length) return;
+    hero.addEventListener('mousemove', (ev)=>{
+      const r = hero.getBoundingClientRect();
+      const x = (ev.clientX - r.left)/r.width - .5;
+      const y = (ev.clientY - r.top)/r.height - .5;
+      layers.forEach(el=>{
+        const d = Number(el.dataset.depth) || 0;
+        el.style.transform = 'translate3d('+(x*d)+'px,'+(y*d)+'px,0)';
+      });
+    });
+    hero.addEventListener('mouseleave', ()=>{
+      layers.forEach(el=>{ el.style.transform = 'none'; });
+    });
+  })();
+
   // reveal on scroll
   const revealEls = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries)=>{

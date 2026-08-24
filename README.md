@@ -1,4 +1,4 @@
-# Douglas Viegas · Poderosíssimo Ninja — Linkbio
+# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v2)
 
 Landing page **linkbio** (versão reduzida) do Douglas Viegas, para uso em link na bio
 e campanhas. Site 100% estático (HTML + CSS + JS), pronto para **Vercel + GitHub**.
@@ -36,12 +36,13 @@ Enquanto o `fid` estiver pendente, o envio do formulário **falha de forma visí
 
 ## Seções (nesta ordem)
 
-1. **Hero** — “A vida é sua!”, foto principal, card de credencial (EUA / basquete) e faixa de 4 números
+1. **Hero** — “Prefere ser otário ou extraordinário?”, persona + nome, foto principal,
+   **card flutuante com o logo**, card de credencial, botões de rede e faixa de 4 números
 2. **Formulário** (integrado ao Leadlovers)
 3. **Temas abordados** (chips)
 4. **A palestra** — layout claro: título + citação + lista de palestras à esquerda, **player de vídeo** à direita
 5. **Carrossel de fotos** (com CTA “Quero essa virada de chave no meu time”) + lightbox
-6. **Frase de fechamento**
+6. **Frase de fechamento** (com os botões de rede)
 7. **Footer**
 
 `obrigado.html` — página de confirmação com CTA de WhatsApp.
@@ -58,17 +59,32 @@ Estrutura e componentes idênticos ao modelo. O que muda é a paleta e o display
 
 | token | valor | origem |
 |---|---|---|
-| `--dark` | `#0A1410` | verde-preto do folder “A VIDA É SUA!” |
-| `--lime` | `#A8E82B` | verde do letreiro “NINJA” dos palcos |
-| `--green` | `#186B3C` | verde profundo, legível sobre fundo claro (botões/links) |
-| `--violet` | `#6D28D9` | acento secundário, do folder “Poderosíssimo Ninja” |
-| `--red` | `#E23B2E` | vermelho Polo (só no ponto dos badges) |
+| `--dark` | `#17100C` | marrom-preto quente |
+| `--orange` | `#F1592A` | laranja do logo — acento vivo sobre escuro |
+| `--flame` | `#C43A18` | laranja queimado, legível sobre claro (5,3:1 no branco) |
+| `--red` | `#EE4035` | vermelho do logo |
+| `--paper-alt` | `#F8F3EF` | papel com calor |
 
 - **Fonte:** Articulat CF (fonte da marca Polo), em `assets/fonts/`.
 - **Display/H1:** Articulat CF **Heavy**, caixa alta e leading fechado — a mesma
   cara das artes do Douglas (no Murilo esse papel era da serifada Misky).
-- **CTA primário:** pílula **lime com texto escuro** (`.btn-lime`) — maior contraste
-  do sistema, coerente com a persona.
+- **CTA primário:** pílula **laranja com texto escuro** (`.btn-orange`) — 5,7:1,
+  o maior contraste do sistema, coerente com a persona.
+- **Logo dele** (`assets/img/logos/douglas-ninja.png`) no menu, em card flutuante
+  no hero (com parallax de mouse) e no footer. Também é o favicon.
+
+## Redes sociais do Douglas
+
+Só as **duas contas confirmadas** — que são exatamente as que o kit destaca:
+
+| rede | link | onde conferi |
+|---|---|---|
+| Instagram | `instagram.com/douglasviegas` | conta se chama “Douglas Viegas - Poderosíssimo Ninja” |
+| YouTube | `youtube.com/@nuncamexa` | handle resolve para o canal “Nunca Mexa” |
+
+Aparecem em 3 pontos do `index.html` (hero, frase de fechamento, footer) e no
+`obrigado.html`. **Não** inclui TikTok/LinkedIn/Facebook: não achei conta oficial
+confirmada. Se existirem, é só duplicar um `.social-pill`.
 
 ## Conteúdo — de onde veio
 
@@ -81,10 +97,11 @@ Tudo extraído de `../_base`:
 
 | arquivo | origem |
 |---|---|
-| `hero.jpg` | `MELHORES FOTOS/DSC09282.JPG` |
+| `hero.jpg` | `MELHORES FOTOS/A7307526.JPG` (luz quente, casa com a paleta) |
 | `obrigado.jpg` | `Fotos/2R6A3868-Editar.jpeg` |
-| `thumb-palestra.jpg` | `Fotos/v2_623aef4c-...jpg` |
+| `thumb-palestra.jpg` | `MELHORES FOTOS/DSC00062.JPG` (tela com o nome dele) |
 | `palco-01` … `palco-10` | seleção de `MELHORES FOTOS/` e `Fotos/` |
+| `logos/douglas-ninja.png` | `Logo - Douglas Viegas.png` (aparado, 512px, alpha) |
 
 ## Deploy no Vercel
 
@@ -106,3 +123,8 @@ git add . && git commit -m "feat: LP linkbio Douglas Viegas" && git push -u orig
       `+3 mi` no Instagram vêm do kit (2025). Vale atualizar se houver dado mais novo.
 - [ ] Depoimentos em vídeo (`_base/DEPOIMENTOS/`, 4 arquivos) não entraram — a linkbio
       não tem seção de prova social. Ficam disponíveis para a LP completa.
+- [ ] **Deputado federal:** o Douglas assumiu uma vaga na Câmara dos Deputados em
+      2023 (“Poderosíssimo Ninja”). O kit da Polo não menciona isso e a LP também
+      não — decisão de posicionamento que fica com vocês, não com a página.
+- [ ] Redes além de Instagram e YouTube: se houver TikTok/LinkedIn oficiais, me passa
+      que eu ligo (ver seção “Redes sociais do Douglas”).

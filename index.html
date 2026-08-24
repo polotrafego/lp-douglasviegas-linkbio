@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Douglas Viegas · Poderosíssimo Ninja · A vida é sua! Prefere ser otário ou extraordinário?</title>
+<title>Douglas Viegas · Poderosíssimo Ninja · Prefere ser otário ou extraordinário?</title>
 <meta name="description" content="Solicite uma proposta de palestra com Douglas Viegas, o Poderosíssimo Ninja. Sem rodeios para alcançar o extraordinário, porque o sucesso só depende de você. Palestrante exclusivo Polo Palestrantes.">
-<meta property="og:title" content="Douglas Viegas · Poderosíssimo Ninja · A vida é sua!">
+<meta property="og:title" content="Douglas Viegas · Poderosíssimo Ninja">
 <meta property="og:description" content="Prefere ser otário ou extraordinário? Uma palestra sem rodeios sobre autorresponsabilidade, atitude e alta performance. Palestrante exclusivo Polo Palestrantes.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0A1410">
-<link rel="icon" type="image/svg+xml" href="assets/img/logos/polo-icone.svg">
+<meta name="theme-color" content="#17100C">
+<link rel="icon" type="image/png" href="assets/img/logos/douglas-ninja-64.png">
 <link rel="preload" href="assets/fonts/ArticulatCF-Heavy.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="assets/fonts/ArticulatCF-Bold.otf" as="font" type="font/otf" crossorigin>
 
@@ -18,16 +18,17 @@
 <link rel="stylesheet" href="//paginas.rocks/Content/capture/forms/form001.css" />
 <!-- ==== fim leadlovers CSS ==== -->
 
-<link rel="stylesheet" href="css/styles.css?v=1">
+<link rel="stylesheet" href="css/styles.css?v=2">
 </head>
 <body>
 
 <div class="topbar">
   <div class="topbar-inner">
     <div class="logo">
+      <img class="logo-mark-nav" src="assets/img/logos/douglas-ninja.png" alt="Douglas Viegas · Poderosíssimo Ninja" width="512" height="512">
       <span class="wordmark">Douglas <b>Viegas</b></span>
     </div>
-    <button class="btn btn-lime btn-sm" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
+    <button class="btn btn-orange btn-sm" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
       <span class="label"><span class="label-full">Solicitar proposta</span><span class="label-short">Proposta</span></span>
       <span class="icon-circle"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
     </button>
@@ -37,13 +38,13 @@
 <!-- HERO -->
 <section class="hero-section">
   <div class="wrap">
-    <div class="hero-card">
+    <div class="hero-card" id="heroCard">
       <div class="hero-grid">
         <div>
           <span class="badge badge-dark"><span class="dot"></span>PALESTRANTE EXCLUSIVO POLO</span>
-          <p class="hero-kicker">Poderosíssimo Ninja · o terror dos otários</p>
-          <h1>A vida é <span class="accent">sua!</span></h1>
-          <p class="sub">Prefere ser otário ou extraordinário? Douglas Viegas sobe no palco sem rodeios, com a força da rua e a experiência de quem superou todos os “nãos”, para provocar o seu time a assumir a autoria da própria jornada.</p>
+          <p class="hero-kicker">Poderosíssimo Ninja<span class="sep"></span><span class="who">Douglas Viegas</span></p>
+          <h1>Prefere ser otário ou <span class="accent">extraordinário?</span></h1>
+          <p class="sub"><b>A vida é sua!</b> Douglas Viegas sobe no palco sem rodeios, com a força da rua e a experiência de quem superou todos os “nãos”, para provocar o seu time a assumir a autoria da própria jornada.</p>
           <div class="hero-ctas">
             <span class="beam">
               <button class="btn beam-inner" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
@@ -52,14 +53,35 @@
               </button>
             </span>
           </div>
+          <!-- redes do Douglas: só as duas contas confirmadas (as que o kit destaca) -->
+          <div class="social-row">
+            <a class="social-pill" href="https://www.instagram.com/douglasviegas/" target="_blank" rel="noopener" aria-label="Instagram de Douglas Viegas: @douglasviegas">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+              @douglasviegas
+            </a>
+            <a class="social-pill" href="https://www.youtube.com/@nuncamexa" target="_blank" rel="noopener" aria-label="Canal Nunca Mexa no YouTube">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l5-2.8z"/></svg></span>
+              Nunca Mexa
+            </a>
+          </div>
           <p class="hero-fine">Sem abordagem invasiva. Primeiro entendemos o contexto do seu evento, depois indicamos o melhor formato.</p>
         </div>
         <div class="hero-photo-col">
-          <div class="hero-photo-frame">
+          <div class="hero-photo-frame" data-depth="-14">
             <img src="assets/img/photos/hero.jpg" alt="Douglas Viegas, o Poderosíssimo Ninja, em palco" width="1100" height="1375" loading="eager" fetchpriority="high" style="object-position:center top">
             <div class="duo"></div>
           </div>
-          <div class="hero-trust-card">
+          <!-- card flutuante com o logo dele (padrão da LP do Dennis / home do Academy) -->
+          <div class="logo-float" data-depth="26">
+            <div class="lf-inner">
+              <img src="assets/img/logos/douglas-ninja.png" alt="" width="512" height="512" aria-hidden="true">
+              <span>
+                <span class="lf-lbl">A marca</span>
+                <span class="lf-nm">Nunca Mexa</span>
+              </span>
+            </div>
+          </div>
+          <div class="hero-trust-card" data-depth="-22">
             <div class="num num-word">“Nunca Mexa”</div>
             <div class="cap">Mega influenciador</div>
             <p>Criador do canal que virou referência em atitude e protagonismo, com discurso direto e linguagem popular.</p>
@@ -183,7 +205,7 @@
         <p class="p-quote">“A maior prova de amor que você pode dar é você espetacular.”<span>Douglas Viegas</span></p>
         <ul class="palestra-list">
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>A vida é sua!</b> — Prefere ser otário ou extraordinário?</span></li>
-          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Virando o jogo</b> — Sejam bem-vindos à Faculdade do Poderosíssimo Ninja.</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Nunca Mexa</b> — A Faculdade do Poderosíssimo Ninja.</span></li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Na busca do extraordinário</b> — escolhas, identidade e força interna.</span></li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Formato palestra-show</b> — com atração musical e kit da marca “Nunca Mexa”.</span></li>
         </ul>
@@ -201,7 +223,7 @@
 <section class="reveal" id="galeria">
   <div class="wrap">
     <div class="section-cta gallery-cta">
-      <button class="btn btn-lime btn-lg btn-block" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
+      <button class="btn btn-orange btn-lg btn-block" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
         <span class="label">Quero essa virada de chave no meu time</span>
         <span class="icon-circle"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
       </button>
@@ -217,7 +239,7 @@
         <div class="photo-card"><img src="assets/img/photos/palco-07.jpg" alt="Douglas Viegas em palco" loading="lazy"></div>
         <div class="photo-card"><img src="assets/img/photos/palco-08.jpg" alt="Douglas Viegas em evento de alta performance" loading="lazy"></div>
         <div class="photo-card"><img src="assets/img/photos/palco-09.jpg" alt="Plateia em evento com Douglas Viegas" loading="lazy"></div>
-        <div class="photo-card"><img src="assets/img/photos/palco-10.jpg" alt="Auditório lotado em palestra de Douglas Viegas" loading="lazy"></div>
+        <div class="photo-card"><img src="assets/img/photos/palco-10.jpg" alt="Retrato de Douglas Viegas" loading="lazy"></div>
       </div>
       <div class="carousel-nav">
         <button class="icon-circle-nav" onclick="scrollCarousel('palcoTrack',-1)" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -232,6 +254,18 @@
   <div class="wrap">
     <p class="closing-quote-text">Eu me recuso a jogar fora esta encarnação. Nós vamos viver o <span class="accent">extraordinário.</span></p>
     <span class="closing-quote-by">Douglas Viegas · Poderosíssimo Ninja</span>
+    <div class="closing-social">
+      <div class="social-row social-row-light" style="margin-top:0">
+        <a class="social-pill" href="https://www.instagram.com/douglasviegas/" target="_blank" rel="noopener" aria-label="Instagram de Douglas Viegas: @douglasviegas">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+          @douglasviegas
+        </a>
+        <a class="social-pill" href="https://www.youtube.com/@nuncamexa" target="_blank" rel="noopener" aria-label="Canal Nunca Mexa no YouTube">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l5-2.8z"/></svg></span>
+          Nunca Mexa
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -239,7 +273,10 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="logo"><span class="logo-mark"><img src="assets/img/logos/polo.svg" alt="Polo Palestrantes"></span></div>
+        <div class="footer-brand">
+          <img class="ninja" src="assets/img/logos/douglas-ninja.png" alt="Douglas Viegas · Poderosíssimo Ninja" width="512" height="512">
+          <span class="logo-mark"><img src="assets/img/logos/polo.svg" alt="Polo Palestrantes"></span>
+        </div>
         <p class="footer-tag">Curadoria de palestrantes para empresas que querem transformar seus eventos em experiências memoráveis.</p>
       </div>
       <div class="footer-quote">
@@ -253,6 +290,11 @@
           <p>Seg. a sex., 9h às 18h</p>
           <a href="#form">Contratar Douglas Viegas →</a>
         </div>
+        <div class="footer-col">
+          <h5>Redes do Douglas</h5>
+          <a href="https://www.instagram.com/douglasviegas/" target="_blank" rel="noopener">Instagram @douglasviegas →</a>
+          <a href="https://www.youtube.com/@nuncamexa" target="_blank" rel="noopener">YouTube Nunca Mexa →</a>
+        </div>
       </div>
     </div>
     <div class="footer-bottom">© 2026 Douglas Viegas | Polo Palestrantes · Curadores de Palestras.</div>
@@ -264,7 +306,7 @@
   <img src="" alt="" id="lightbox-img">
 </div>
 
-<script src="js/main.js?v=1"></script>
+<script src="js/main.js?v=2"></script>
 
 <!-- ==== leadlovers: JS de captura ==== -->
 <script type="text/javascript" src="//paginas.rocks/scripts/capture/capture.js"></script>
