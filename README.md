@@ -1,4 +1,4 @@
-# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v2)
+# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v3)
 
 Landing page **linkbio** (versão reduzida) do Douglas Viegas, para uso em link na bio
 e campanhas. Site 100% estático (HTML + CSS + JS), pronto para **Vercel + GitHub**.
@@ -36,11 +36,11 @@ Enquanto o `fid` estiver pendente, o envio do formulário **falha de forma visí
 
 ## Seções (nesta ordem)
 
-1. **Hero** — “Prefere ser otário ou extraordinário?”, persona + nome, foto principal,
-   **card flutuante com o logo**, card de credencial, botões de rede e faixa de 4 números
+1. **Hero** — “A dose de protagonismo que seu evento precisa”, persona + nome, foto
+   principal, **card flutuante com o logo**, card de credencial e faixa de 4 números
 2. **Formulário** (integrado ao Leadlovers)
 3. **Temas abordados** (chips)
-4. **A palestra** — layout claro: título + citação + lista de palestras à esquerda, **player de vídeo** à direita
+4. **A palestra** — layout claro: título + contexto + citação à esquerda, **player de vídeo** à direita
 5. **Carrossel de fotos** (com CTA “Quero essa virada de chave no meu time”) + lightbox
 6. **Frase de fechamento** (com os botões de rede)
 7. **Footer**
@@ -82,9 +82,11 @@ Só as **duas contas confirmadas** — que são exatamente as que o kit destaca:
 | Instagram | `instagram.com/douglasviegas` | conta se chama “Douglas Viegas - Poderosíssimo Ninja” |
 | YouTube | `youtube.com/@nuncamexa` | handle resolve para o canal “Nunca Mexa” |
 
-Aparecem em 3 pontos do `index.html` (hero, frase de fechamento, footer) e no
-`obrigado.html`. **Não** inclui TikTok/LinkedIn/Facebook: não achei conta oficial
-confirmada. Se existirem, é só duplicar um `.social-pill`.
+Aparecem em 2 pontos do `index.html` (frase de fechamento e footer) e no
+`obrigado.html`. **Não** ficam no hero — saíram na v3 para enxugar o topo.
+
+**Não** inclui TikTok/LinkedIn/Facebook: não achei conta oficial confirmada.
+Se existirem, é só duplicar um `.social-pill`.
 
 ## Conteúdo — de onde veio
 
