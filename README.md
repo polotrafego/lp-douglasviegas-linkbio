@@ -1,4 +1,4 @@
-# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v3)
+# Douglas Viegas · Poderosíssimo Ninja — Linkbio (v4)
 
 Landing page **linkbio** (versão reduzida) do Douglas Viegas, para uso em link na bio
 e campanhas. Site 100% estático (HTML + CSS + JS), pronto para **Vercel + GitHub**.
@@ -9,28 +9,42 @@ do Douglas.
 
 ---
 
-## ⚠️ AÇÃO OBRIGATÓRIA ANTES DO DEPLOY
+## Formulário (Leadlovers — CRM conectado)
 
-O formulário está com o **fid do Leadlovers pendente**. É o único item que falta
-para a página ficar 100% funcional.
+`mid` **681453** (conta Polo) · `fid` **77562** (formulário do Douglas Viegas).
 
-1. Criar o formulário do Douglas Viegas no painel do Leadlovers (conta Polo, `mid` **681453**).
-2. Em `index.html`, trocar as **2 ocorrências** de `__PENDENTE_FID__` pelo `fid` numérico:
-   - o `<input type="hidden" id="fid" ...>`
-   - a `<img>` de tracking (`llimages.com/redirect/...?f=`) no fim do `<form>`
-3. Confirmar que os ids dos campos do formulário novo batem com os usados aqui
-   (são ids de conta e se repetem nas outras LPs da Polo):
+Os três pedaços do código oficial estão no lugar:
 
-   | campo | id / name |
-   |---|---|
-   | Nome | `llfield89894` |
-   | E-mail profissional | `llfield89892` |
-   | Telefone com DDD | `llfield89893` |
-   | Empresa / evento | `llfield89921` |
-   | Por que o Douglas? | `llfield89891` |
+| pedaço | onde |
+|---|---|
+| CSS do design (`form001.css` + Roboto) | `<head>` do `index.html` |
+| `<form class="llform001">` | dentro do `.form-card` |
+| `capture.js` | antes do `</body>` |
 
-Enquanto o `fid` estiver pendente, o envio do formulário **falha de forma visível**
-(mensagem de erro do Leadlovers) — de propósito, para não perder lead em silêncio.
+**Não alterar** `action`, `method`, os `id`/`name` dos campos nem os `<input hidden>`:
+é por eles que o `capture.js` entrega o lead no CRM.
+
+| campo | id / name | obrigatório |
+|---|---|---|
+| Nome | `llfield89894` | sim |
+| E-mail profissional | `llfield89892` | sim |
+| Telefone com DDD | `llfield89893` | sim |
+| Por que esse palestrante? | `llfield89891` | não |
+
+Ajustes feitos em cima do código oficial (mesmo padrão das outras LPs da Polo):
+
+- **Ordem dos campos** trocada para nome → e-mail → telefone → mensagem. O CRM casa
+  pelo `id`, não pela ordem no DOM.
+- Os **`<label>`** continuam no DOM (leitor de tela + o `for` que o `capture.js` usa)
+  e somem da tela via `.llform001 label` no `styles.css` — o design do card usa placeholder.
+- Botão de envio com rótulo on-brand (“Contratar Douglas Viegas”) em vez de “Enviar”.
+- Mensagens de validação no vermelho da marca (`--red`).
+- O `js/main.js` intercepta o XHR do `capture.js` e, no sucesso, redireciona para
+  `obrigado.html` em vez da URL padrão do painel.
+
+**Campo que não entrou:** as outras LPs têm um “Nome da empresa ou do evento”
+(`llfield89921`). O formulário 77562 não inclui esse campo, então ele foi retirado
+daqui — se quiserem capturar isso, é preciso adicionar o campo no painel primeiro.
 
 ---
 
@@ -118,7 +132,11 @@ git add . && git commit -m "feat: LP linkbio Douglas Viegas" && git push -u orig
 
 ## Pendências / a confirmar
 
-- [ ] **`fid` do Leadlovers** (bloqueia o formulário — ver acima).
+- [ ] **Envio real do formulário não foi testado de ponta a ponta.** O wiring está
+      verificado (o `capture.js` carrega, valida os 3 campos obrigatórios e não
+      dispara POST com o form vazio), mas um envio de verdade cria um lead real no
+      CRM — então ficou para vocês fazerem com um dado de teste, conferindo que o
+      lead cai no Leadlovers e que a página vai para o `obrigado.html`.
 - [ ] **WhatsApp do `obrigado.html`:** usa `5512982506250`, o contato do kit. Confirmar
       se é o número de atendimento correto para esse palestrante.
 - [ ] **Números do hero:** `+100 mi` de views, `+500 mil` inscritos no “Nunca Mexa” e

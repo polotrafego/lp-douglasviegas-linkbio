@@ -260,7 +260,11 @@
 
   /* ajustes on-brand para o formulário do Leadlovers */
   /* remove o fundo branco do form e o padding duplicado */
-  .form-card .llform001{ background-color:transparent !important; padding:0 !important; box-shadow:none !important; }
+  .form-card .llform001{ background-color:transparent !important; padding:0 !important; box-shadow:none !important; border:none !important; margin:0 !important; width:100% !important; max-width:none !important; }
+  .form-card .llform001 > div{ margin-bottom:14px; }
+  /* os <label> do código oficial ficam no DOM (leitor de tela e o `for` que o
+     capture.js usa), mas somem da tela: o design do card usa placeholder */
+  .form-card .llform001 label{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; border:0; }
   /* campos: cantos arredondados de 16px, borda sutil da marca */
   .form-card .llform001 > div > input,
   .form-card .llform001 > div > select,
@@ -272,6 +276,8 @@
   .form-card .llform001 .button-bar button{ width:100%; background:var(--flame); color:#fff; border:none; padding:15px; border-radius:10px; font-family:'Articulat CF',sans-serif; font-weight:800; font-size:15px; cursor:pointer; transition:background .2s ease; }
   .form-card .llform001 .button-bar button:hover{ background:var(--flame-deep); }
   .form-card .llform001 .form-consent{ font-size:11px; color:var(--text-soft); line-height:1.5; margin-top:12px; }
+  /* mensagens de validação do capture.js: no vermelho da marca, não no default */
+  .form-card .llform001 .field-error{ color:var(--red) !important; font-family:'Articulat CF',sans-serif; font-size:12px; font-weight:600; line-height:1.4; margin-top:6px; }
 
   /* frase de fechamento */
   .closing-quote{ padding:70px 0 80px; text-align:center; }
